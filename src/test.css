@@ -1,0 +1,11 @@
+:root {
+    --black: #232323;
+    --size: 40px;
+    --red: red
+}
+
+.title {
+    background-color: var(--black);
+    font-size: var(--size);
+    color: var(--red);
+}
