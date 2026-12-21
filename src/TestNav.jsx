@@ -7,6 +7,7 @@ const TestNav = () => {
             <Link to='/demo'>Demo</Link>
             <Link to='/test'>Test</Link>
             <Link to='/'>Show</Link>
+            <Link to='/content'>Hello</Link>
         </>
     )
 }
