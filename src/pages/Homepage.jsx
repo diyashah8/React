@@ -1,12 +1,12 @@
 import React from 'react'
 import Carousel from '../components/Carousel'
-import Cart from '../components/cart'
+import Card from "../components/Card";
 
 const Homepage = () => {
     return (
         <>
             <Carousel />
-            <Cart />
+            <Card />
         </>
 
     )
