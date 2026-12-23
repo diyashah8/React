@@ -6,7 +6,7 @@ const Homepage = () => {
     return (
         <>
             <Carousel />
-            <h1>Welcome </h1>
+
             <Card />
         </>
 

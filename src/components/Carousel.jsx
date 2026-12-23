@@ -11,13 +11,13 @@ const Carousel = () => {
                 </div>
                 <div className="carousel-inner">
                     <div className="carousel-item active">
-                        <img src="/images/a.jpg" className="d-block w-100" alt="..." />
+                        <img src="/images/d.jpg" className="d-block w-100" alt="..." />
                     </div>
                     <div className="carousel-item">
-                        <img src="/images/b.jpg" className="d-block w-100" alt="..." />
+                        <img src="/images/d.jpg" className="d-block w-100" alt="..." />
                     </div>
                     <div className="carousel-item">
-                        <img src="/images/c.jpg" className="d-block w-100" alt="..." />
+                        <img src="/images/d.jpg" className="d-block w-100" alt="..." />
                     </div>
                 </div>
                 <button className="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
