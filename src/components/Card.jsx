@@ -7,7 +7,7 @@ const Card = () => {
                 <div className="row row-cols-1 row-cols-md-4 g-4">
                     <div className="col">
                         <div className="card">
-                            <img src="/images/b.jpg" className="card-img-top" alt="..." />
+                            <img src="/images/d.jpg" className="card-img-top" alt="..." />
                             <div className="card-body">
                                 <h5 className="card-title">Card title</h5>
                                 <Link to="#" className="btn btn-success">View Details</Link>
