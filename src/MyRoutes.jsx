@@ -34,6 +34,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import Layout from './components/Layout'
 import Homepage from './pages/Homepage'
 import Login from './pages/Login'
+import IncrementDecrement from './hooks/IncrementDecrement'
 
 
 
@@ -46,7 +47,7 @@ const MyRoutes = () => {
                     <Route index element={<Homepage />} />
                     <Route path='login' element={<Login />} />
                 </Route>
-
+                <Route path='/hooks/first' element={<IncrementDecrement />} />
             </Routes>
 
         </Router>
